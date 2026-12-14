@@ -6,3 +6,6 @@
 .Rproj.user/DAAF7741/cpp-definition-cache
 .Rproj.user
 docs
+
+# Claude Code personal settings and local files
+/.claude/settings.local.json
